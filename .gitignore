@@ -1,0 +1,13 @@
+# User-uploaded place photos (keep the folder itself)
+uploads/*
+!uploads/.gitkeep
+
+# Local environment / secrets
+.env
+
+# Editor & OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
